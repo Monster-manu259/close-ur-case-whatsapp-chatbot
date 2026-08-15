@@ -1,0 +1,14 @@
+uvicorn==0.51.0
+fastapi==0.139.0
+gitpython>=3.1.43
+pydantic>=2.0.0
+python-dotenv>=1.0.1
+python-multipart>=0.0.9
+langchain-openai>=1.4.1
+langchain-groq>=1.0.0
+langchain-google-genai>=3.0.0
+langchain-core>=1.4.9
+langgraph>=1.2.9
+langsmith>=0.10.5
+markdown>=3.10.3
+xhtml2pdf>=0.2.17

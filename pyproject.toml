@@ -1,0 +1,30 @@
+[project]
+name = "code-documentation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi==0.139.0",
+    "uvicorn==0.51.0",
+    "gitpython>=3.1.43",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.0.1",
+    "python-multipart>=0.0.9",
+    "langchain-openai>=1.4.1",
+    "langchain-groq>=1.0.0",
+    "langchain-google-genai>=3.0.0",
+    "langchain-core>=1.4.9",
+    "langgraph>=1.2.9",
+    "langsmith>=0.10.5",
+    "markdown>=3.10.3",
+    "xhtml2pdf>=0.2.17",
+    "groq>=0.37",
+    "langchain",
+    "langchain_anthropic",
+    "pinecone",
+    "requests>=2.34",
+    "sentence_transformers",
+    "sqlalchemy",
+    "starlette>=1.3",
+]
